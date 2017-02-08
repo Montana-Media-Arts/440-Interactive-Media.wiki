@@ -1,0 +1,24 @@
+_There will be a project progress review on Monday, February 13th_
+
+_The final submission will be the following Monday, February 20th_
+
+
+# Interactive Project 1
+
+Please create an interactive art project that begins to explore issues of "interaction", "interaction design", and "agents". You are free to create whatever type of project you want, as long as you can discuss it and think about it within these terms. Likewise, you are welcome to use any technology you deem as 'appropriate' for this first project.
+
+If you are uncomfortable with discussing this work within the terms outlines above, please refer yourself back to the readings from week 1.
+
+- [Edmonds, Ernest. _The Art of Interaction_. Create10 - The interaction design conference, Edinburgh Napier University, UK, 30 June - 2 July 2010.](http://ewic.bcs.org/content/ConWebDoc/36532)
+- [Lowgren, Jonas. _Interaction Design - Breif Intro_. Interaction Design Foundation. https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro.](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro)
+
+
+## Deliverables
+
+You are expected to deliver the following for the project.
+
+NOTE: The delivery method will be further outlined closer to the deadline on the 20th.
+
+- All code for the project.
+    - This should be clean, clear, and well documented (meaning comments).
+-
