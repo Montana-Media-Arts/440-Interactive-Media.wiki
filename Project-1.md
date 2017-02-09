@@ -21,4 +21,9 @@ NOTE: The delivery method will be further outlined closer to the deadline on the
 
 - All code for the project.
     - This should be clean, clear, and well documented (meaning comments).
--
+- A demo video. This should clearly show your project in action, as well as its abilities, limitations, & a description of what/why.
+- A paper in conference format (2-4 pages).
+    - 2 column
+    - 10 pt
+    - single spaced
+    - with headings
