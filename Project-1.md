@@ -1,6 +1,6 @@
 _There will be a project progress review on Monday, February 13th_
 
-_The final submission will be the following Monday, February 20th_
+_The final submission will be the following Wednesday, February 22th_
 
 
 # Interactive Project 1
