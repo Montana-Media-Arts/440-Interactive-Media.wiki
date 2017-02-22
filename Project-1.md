@@ -28,10 +28,7 @@ NOTE: The delivery method will be further outlined closer to the deadline on the
     - single spaced
     - with headings
 
--kyle gustafson [project](https://sn0wh0use.github.io/creative-coding/character%20maker/) -[video](https://www.youtube.com/watch?v=22GEzMruzcc&feature=youtu.be) -[paper](https://github.com/SN0WH0USE/creative-coding/blob/master/character%20maker/FANTASY%20SPRITE%20SHOP.docx)
-
+- kyle gustafson [project](https://sn0wh0use.github.io/creative-coding/character%20maker/) -[video](https://www.youtube.com/watch?v=22GEzMruzcc&feature=youtu.be) -[paper](https://github.com/SN0WH0USE/creative-coding/blob/master/character%20maker/FANTASY%20SPRITE%20SHOP.docx)
 - Stephen Round - [Project](https://stephenround.github.io/MAR440/Sculpture/) - [Video](https://vimeo.com/205073385) - [Paper](https://github.com/StephenRound/MAR440/blob/master/Sculpture/Project1Paper.pdf)
-
 - Katherine Ayers [Project](ghostmoth.github.io/flyswatter/) -[video/Readme] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/flyswatter)- [paper](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/flyswatter/interactive%20media%20project%201%20paper.pdf)
-
 - Quinn Bruderer [Project] (https://quintinbruderer.github.io/InteractiveMedia2/Project%201/Project%201/) - [readme and video] (https://github.com/quintinbruderer/InteractiveMedia2/tree/master/Project%201/Project%201)
