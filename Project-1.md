@@ -32,4 +32,4 @@ NOTE: The delivery method will be further outlined closer to the deadline on the
 
 - Stephen Round - [Project](https://stephenround.github.io/MAR440/Sculpture/) - [Video](https://vimeo.com/205073385) - [Paper](https://github.com/StephenRound/MAR440/blob/master/Sculpture/Project1Paper.docx)
 
-- Katherine Ayers [Project](ghostmoth.github.io/flyswatter/) -[video/Readme] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/flyswatter) [paper](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/flyswatter/interactive%20media%20project%201%20paper.pdf)
+- Katherine Ayers [Project](ghostmoth.github.io/flyswatter/) -[video/Readme] (https://github.com/ghostmoth/ghostmoth.github.io/tree/master/flyswatter)- [paper](https://github.com/ghostmoth/ghostmoth.github.io/blob/master/flyswatter/interactive%20media%20project%201%20paper.pdf)
