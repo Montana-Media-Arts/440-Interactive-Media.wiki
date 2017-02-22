@@ -28,4 +28,4 @@ NOTE: The delivery method will be further outlined closer to the deadline on the
     - single spaced
     - with headings
 
-kyle gustafson [project](https://sn0wh0use.github.io/creative-coding/character%20maker/) [video]() [paper]()
+kyle gustafson [project](https://sn0wh0use.github.io/creative-coding/character%20maker/) [video](https://www.youtube.com/watch?v=22GEzMruzcc&feature=youtu.be) [paper]()
