@@ -29,3 +29,5 @@ NOTE: The delivery method will be further outlined closer to the deadline on the
     - with headings
 
 kyle gustafson [project](https://sn0wh0use.github.io/creative-coding/character%20maker/) [video](https://www.youtube.com/watch?v=22GEzMruzcc&feature=youtu.be) [paper]()
+
+-Stephen Round - [Project](stephenround.github.io/MAR440/Sculpture) - [Video](https://vimeo.com/205073385) - [Paper](https://github.com/StephenRound/MAR440/blob/master/Sculpture/Project1Paper.docx)
