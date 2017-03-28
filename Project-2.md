@@ -27,3 +27,7 @@ Examples include;
 This system should be composed of goal-oriented, autonomous agents, who are capable of knowing something about their world (possibly including knowledge of the other agents). These agents will then take in data and compare that against expectations of their environment (or other agents). These comparisons should be used by the agents to then work towards their goal/s.
 
 You are to have at least 3 agents in your system. (More are encouraged.) Furthermore, your system should comprise at least two species or types of agents. (i.e. of the three agents, two can be the same code with different initial parameters. The third may be another class.)
+
+# SUBMISSIONS 
+
+- Quinn Bruderer [Project] (https://quintinbruderer.github.io/InteractiveMedia2/Project%202/) - [readme and video] (https://github.com/quintinbruderer/InteractiveMedia2/tree/master/Project%202) [Paper] (asdf)
