@@ -31,3 +31,5 @@ You are to have at least 3 agents in your system. (More are encouraged.) Further
 # SUBMISSIONS 
 
 - Quinn Bruderer [Project](https://quintinbruderer.github.io/InteractiveMedia2/Project%202/) - [readme and video](https://github.com/quintinbruderer/InteractiveMedia2/tree/master/Project%202) - [Paper](asdf)
+- kyle gustafson[Project](https://sn0wh0use.github.io/creative-coding/chaseing%20ball/) - [readme and video]() - [Paper]()
+
