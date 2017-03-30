@@ -30,7 +30,9 @@ You are to have at least 3 agents in your system. (More are encouraged.) Further
 
 # SUBMISSIONS 
 
-- Quinn Bruderer [Project](https://quintinbruderer.github.io/InteractiveMedia2/Project%202/) - [readme and video](https://github.com/quintinbruderer/InteractiveMedia2/tree/master/Project%202) - [Paper](asdf)
+- Quinn Bruderer [Project](https://quintinbruderer.github.io/InteractiveMedia2/Project%202/) - [readme and video](https://github.com/quintinbruderer/InteractiveMedia2/tree/master/Project%202) - [Paper](https://github.com/quintinbruderer/InteractiveMedia2/files/881165/Project2Document.pdf)
 - kyle gustafson[Project](https://sn0wh0use.github.io/creative-coding/chaseing%20ball/) - [readme and video]() - [Paper]()
 - Katherine Ayers [Project](https://ghostmoth.github.io/windenvironment/) - [readme and video]() - [Paper]()
 - Stephen Round [Project](https://stephenround.github.io/MAR440/Roshambo/) - [Readme](https://github.com/StephenRound/MAR440/tree/master/Roshambo/assets) - [Video(coming soon)]() - [Paper](https://github.com/StephenRound/MAR440/blob/master/Roshambo/Project2Paper.pdf)
+
+
