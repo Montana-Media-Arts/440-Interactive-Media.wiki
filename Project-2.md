@@ -35,5 +35,5 @@ You are to have at least 3 agents in your system. (More are encouraged.) Further
 - Katherine Ayers [Project](https://ghostmoth.github.io/windenvironment/) - [readme and video](https://github.com/ghostmoth/ghostmoth.github.io/tree/master/windenvironment) - [Paper](https://ghostmoth.github.io/windenvironment/Interactive%20media%20project%20paper%202.pdf)
 - Stephen Round [Project](https://stephenround.github.io/MAR440/Roshambo/) - [Readme](https://github.com/StephenRound/MAR440/tree/master/Roshambo/assets) - [Video(coming soon)]() - [Paper](https://github.com/StephenRound/MAR440/blob/master/Roshambo/Project2Paper.pdf)
 - Alyssa McClain [Project](https://github.com/admcclain/Project-2) - [Video](https://youtu.be/FqKPgZuRtrU) - [Paper](https://github.com/admcclain/Project-2/blob/master/Project2_Essay.pdf)
-
+- Nic Goodrich [Project](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/440-Interactive-Media/Triple-Agency) - [Paper](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/440-Interactive-Media/Triple-Agency/Race%20Track%20Simulation.pdf)
 
