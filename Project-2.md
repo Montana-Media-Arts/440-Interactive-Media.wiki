@@ -36,4 +36,4 @@ You are to have at least 3 agents in your system. (More are encouraged.) Further
 - Stephen Round [Project](https://stephenround.github.io/MAR440/Roshambo/) - [Readme](https://github.com/StephenRound/MAR440/tree/master/Roshambo/assets) - [Video](https://vimeo.com/216413988) - [Paper](https://github.com/StephenRound/MAR440/blob/master/Roshambo/Project2Paper.pdf)
 - Alyssa McClain [Project](https://github.com/admcclain/Project-2) - [Video](https://youtu.be/FqKPgZuRtrU) - [Paper](https://github.com/admcclain/Project-2/blob/master/Project2_Essay.pdf)
 - Nic Goodrich [Project](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/440-Interactive-Media/Triple-Agency) - [Paper](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/440-Interactive-Media/Triple-Agency/Race%20Track%20Simulation.pdf)
-
+- Mariah Forbes [Project](https://github.com/mf217126/440work/tree/master/Assignment2_response/non_human_interactivesystem) - [README and Video](https://github.com/mf217126/440work/tree/master/Assignment2_response) - [Paper](https://github.com/mf217126/440work/blob/master/Assignment2_response/Project%202.docx)
